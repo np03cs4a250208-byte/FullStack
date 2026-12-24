@@ -1,4 +1,5 @@
 <?php
+require 'session_config.php';
 
 require __DIR__ . '/connect.php';
 
@@ -11,7 +12,7 @@ $levels = [
 $search = trim($_GET['q'] ?? '');
 $filter = trim($_GET['filter'] ?? '');
 $page = max(1, (int) ($_GET['page'] ?? 1));
-$perPage = 10;
+$perPage = 3;
 
 $where = [];
 $params = [];
@@ -131,6 +132,7 @@ $totalWeeks = $stmt->fetchColumn() ?? 0;
             <a href="#media">Media</a>
             <a href="add.php">Add Course</a>
             <a href="#about">About</a>
+            
         </nav>
     </header>
 

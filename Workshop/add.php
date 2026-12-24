@@ -1,4 +1,5 @@
 <?php
+require 'auth_check.php';
 
 require __DIR__ . '/connect.php';
 
@@ -200,6 +201,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <a href="index.php">Home</a>
             <a href="index.php#courses">Courses</a>
             <a href="add.php">Add Course</a>
+            <a href="logout.php">Logout</a>
         </nav>
 
     </header>
